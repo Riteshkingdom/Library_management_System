@@ -1,0 +1,7 @@
+book_id,title,edition,author,genre,status,times_issued,issue_date
+1,Computer Science,2,Donald knuth,Programming,Available,3,
+2,Animal Farm,1,A.P.J. Abdul Kalam,Allegory,Available,5,
+3,Macbeth,3,William Shakespear,Programming,Available,2,
+4,Harry Potter,1,J.k Rowling,Fiction,Available,4,
+5,Pinocchio,1,Carlo Collodi,Fiction,Available,1,
+6,Little Women,1,Dr.Subramanyam Jaishankar,Historic Friction,Available,0,
